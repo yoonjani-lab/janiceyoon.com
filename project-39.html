@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="view-transition" content="same-origin" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brand Experience Design: Interstellar · 2026</title>
+  <link rel="stylesheet" href="css/styles.css?v=347" />
+  <script>try{if(localStorage.getItem("jy-cursor")==="apple")localStorage.removeItem("jy-cursor");if(localStorage.getItem("jy-cursor")==="moonstone")localStorage.removeItem("jy-cursor");var _jyc=localStorage.getItem("jy-cursor");if(_jyc==="cherry"||localStorage.getItem("jy-cherry-cursor")==="1")document.documentElement.setAttribute("data-cursor","cherry");else if(_jyc==="plumeria"||localStorage.getItem("jy-plumeria-cursor")==="1")document.documentElement.setAttribute("data-cursor","plumeria");else if(_jyc==="bubble"||_jyc==="pearl"||localStorage.getItem("jy-pearl-cursor")==="1")document.documentElement.setAttribute("data-cursor","bubble");else if(_jyc==="sakura")document.documentElement.setAttribute("data-cursor","sakura");}catch(e){}</script>
+  <script src="js/site-cursor-toggle.js?v=12" defer></script>
+  <script src="js/site-home-corner.js?v=2" defer></script>
+  <script src="js/site-cd-center.js?v=47" defer></script>
+  <script src="js/site-undo.js?v=2" defer></script>
+  <script src="js/home-bubble-drag.js?v=22" defer></script>
+  <script src="js/home-flower-drag.js?v=2" defer></script>
+  <script src="js/home-sakura-rain.js?v=5" defer></script>
+</head>
+<body class="portfolio-page project--gallery-first project--webtoon-reader project--oceana-stack project--interstellar-brand">
+<a href="#main" class="skip-link">Skip to main content</a>
+<div class="site-shell">
+<aside class="site-sidebar" aria-label="Primary navigation">
+      <div class="site-sidebar-brand-row">
+<p class="site-sidebar-top">
+        <a href="index.html" class="site-sidebar-logo-link" aria-label="Janice Yoon · home">
+          <img class="site-sidebar-logo" src="assets/home-wordmark-janice-yoon.png?v=3" alt="Janice Yoon" width="480" height="329" decoding="async" />
+        </a>
+      </p>
+      <div class="site-sidebar-cursor-cta">
+<div class="site-sidebar-cursor-row" role="group" aria-label="Custom mouse cursor">
+        <button type="button" class="site-sidebar-bubble" aria-pressed="false" aria-label="Bubble cursor · click to turn on or off">
+          <img src="assets/bubble-cursor.png?v=2" alt="" width="26" height="26" decoding="async" />
+        </button>
+        <button type="button" class="site-sidebar-plumeria" aria-pressed="false" aria-label="Plumeria cursor · click to turn on or off">
+          <img src="assets/sakura-cursor-sm.png?v=1" alt="" width="18" height="18" decoding="async" />
+        </button>
+        <button type="button" class="site-sidebar-sakura" aria-pressed="false" aria-label="Sakura cursor · click to turn on or off">
+          <img src="assets/plumeria-cursor.png?v=3" alt="" width="18" height="18" decoding="async" />
+        </button>
+        <button type="button" class="site-sidebar-cherry" aria-pressed="false" aria-label="Cherry cursor · click to turn on or off">
+          <img src="assets/cherry-cursor.png?v=2" alt="" width="18" height="23" decoding="async" />
+        </button>
+        </div>
+      </div>
+</div>
+<hr class="site-sidebar-hr" />
+      <div class="site-sidebar-byline-block">
+        <p class="site-sidebar-byline">
+          <span class="site-sidebar-byline-line">Multidisciplinary creative</span>
+          <span class="site-sidebar-byline-line">Visual designer</span>
+        </p>
+        </div>
+      <nav class="site-sidebar-nav" aria-label="Site sections">
+        <ul class="site-sidebar-list">
+          <li>
+            <a href="index.html" class="site-sidebar-link">Homepage</a>
+          </li>
+          <li><a href="about.html" class="site-sidebar-link site-sidebar-link--primary">About</a></li>
+        </ul>
+        <ul class="site-sidebar-list">
+          <li class="site-sidebar-group">
+            <a href="creatives/design.html" class="site-sidebar-sublabel site-sidebar-sublabel--link" id="lbl-sidebar-design">Design</a>
+            <a href="creatives/index.html" class="site-sidebar-sublabel site-sidebar-sublabel--link" id="lbl-sidebar-creatives">Creatives</a>
+            <ul class="site-sidebar-sublist" aria-labelledby="lbl-sidebar-creatives">
+              <li><a href="creatives/photography.html" class="site-sidebar-link site-sidebar-link--muted">Photography</a></li>
+              <li><a href="creatives/publications.html" class="site-sidebar-link site-sidebar-link--muted">Publications</a></li>
+              <li><a href="creatives/videography.html" class="site-sidebar-link site-sidebar-link--muted">Videography</a></li>
+            </ul>
+          </li>
+        </ul>
+        <ul class="site-sidebar-list">
+          <li><a href="creatives/flute-series.html" class="site-sidebar-link">Flute series</a></li>
+        </ul>
+        <ul class="site-sidebar-list">
+          <li><a href="resume.html#contact" class="site-sidebar-link">Contact</a></li>
+          <li><a href="resume.html#resume" class="site-sidebar-link">Resume</a></li>
+        </ul>
+      </nav>
+    </aside>
+<div class="site-shell-main">
+  <div class="home-sakura-branch" aria-hidden="true">
+    <div class="home-sakura-branch-col">
+      <div class="home-sakura-branch-stage">
+        <img
+          class="home-sakura-branch-img"
+          src="assets/home-sakura-branch.png?v=4"
+          alt=""
+          width="1024"
+          height="682"
+          decoding="async"
+        />
+      </div>
+      <div class="home-sakura-rain" id="home-sakura-rain" aria-hidden="true"></div>
+    </div>
+  </div>
+  <div class="home-flower-backdrop" aria-hidden="true">
+    <div
+      class="home-flower-slot home-flower-slot--cream"
+      data-flower-drag
+      data-storage-key="jy-home-flower-cream-v1"
+      title="Drag to move"
+    >
+      <div class="home-flower-stage">
+        <div class="home-flower-drift">
+          <div class="home-flower-bloom">
+            <img
+              class="home-flower-img"
+              src="assets/home-flower-bloom.png?v=1"
+              alt=""
+              width="1024"
+              height="1024"
+              decoding="async"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="home-flower-slot home-flower-slot--poppies"
+      data-flower-drag
+      data-storage-key="jy-home-flower-poppies-v1"
+      title="Drag to move"
+    >
+      <div class="home-flower-stage">
+        <div class="home-flower-drift">
+          <div class="home-flower-bloom">
+            <img
+              class="home-flower-img"
+              src="assets/home-poppies-bloom.png?v=1"
+              alt=""
+              width="658"
+              height="987"
+              decoding="async"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main" class="project">
+    <section class="project-top">
+      <div class="project-intro">
+        <h1 class="project-hero-title">Brand Experience Design: Interstellar</h1>
+        <p class="project-hero-medium">Branding / presentation</p>
+        <p class="project-hero-date">2026</p>
+        <div class="project-hero-body">
+          <p class="project-desc">
+          A branded movie presentation deck focused on visual consistency, storytelling flow, and cinematic tone across slides.
+          </p>
+          <p class="project-desc">
+          The layout emphasizes hierarchy, pacing, and polished typography to support clear communication in a presentation format, with a dedicated Interstellar floor plan integrated as part of the visual system.
+          </p>
+        </div>
+        <p class="project-hero-tools"><span class="project-hero-tools-label">Tools</span> Photoshop, Illustrator, Procreate</p>
+      </div>
+    </section>
+
+    <section class="project-media project-media--oceana-stack" aria-label="Brand Experience Design: Interstellar · slide highlights">
+      <div class="project-oceana-stack">
+        <figure class="project-oceana-stack__item">
+          <img
+            src="assets/interstellar-title-treatment-billboard.png"
+            alt="Interstellar branding: title treatment on building-scale outdoor display"
+            decoding="async"
+          />
+        </figure>
+        <figure class="project-oceana-stack__item">
+          <img
+            src="assets/interstellar-title-treatment-titlecard.png"
+            alt="Interstellar branding: title card with tagline and scientific chalkboard texture"
+            loading="lazy"
+            decoding="async"
+          />
+        </figure>
+        <figure class="project-oceana-stack__item">
+          <img
+            src="assets/interstellar-cockpit-call-home.png"
+            alt="Simulator pod interior: cockpit console with Call Home UI and heads-up display"
+            loading="lazy"
+            decoding="async"
+          />
+        </figure>
+        <figure class="project-oceana-stack__item">
+          <img
+            src="assets/interstellar-floorplan-preview.png"
+            alt="Interstellar floor plan drawing preview"
+            loading="lazy"
+            decoding="async"
+          />
+        </figure>
+        <figure class="project-oceana-stack__item">
+          <img
+            src="assets/interstellar-slide-nasa-debrief.png"
+            alt="Interstellar brand experience slide: NASA-style debrief scene"
+            loading="lazy"
+            decoding="async"
+          />
+        </figure>
+        <figure class="project-oceana-stack__item">
+          <img
+            src="assets/interstellar-slide-string-puzzle.png"
+            alt="Interstellar brand experience slide: multidimensional string puzzle concept"
+            loading="lazy"
+            decoding="async"
+          />
+        </figure>
+        <figure class="project-oceana-stack__item">
+          <img
+            src="assets/interstellar-slide-spaceship-hallway.png"
+            alt="Interstellar brand experience slide: spaceship hallway with corn installation"
+            loading="lazy"
+            decoding="async"
+          />
+        </figure>
+        <figure class="project-oceana-stack__item">
+          <img
+            src="assets/interstellar-docking-mission-concept.png"
+            alt="The Docking Mission: concept board with dome projections, endurance-style pods, and experience notes"
+            loading="lazy"
+            decoding="async"
+          />
+        </figure>
+        <figure class="project-oceana-stack__item">
+          <img
+            src="assets/interstellar-experience-sketches-sheet.png"
+            alt="Interstellar brand experience: floor plan and title wall concept sketches"
+            loading="lazy"
+            decoding="async"
+          />
+        </figure>
+        <figure class="project-oceana-stack__item">
+          <img
+            src="assets/interstellar-moodboard.png"
+            alt="Interstellar brand experience moodboard with film references and color palette"
+            loading="lazy"
+            decoding="async"
+          />
+        </figure>
+      </div>
+    </section>
+
+    <section class="project-media project-deck-pdf project-media--branded-deck" id="presentation" aria-labelledby="deck-pdf-heading">
+      <h2 class="project-deck-pdf-heading" id="deck-pdf-heading">Presentation</h2>
+      <div class="project-portfolio-scroll" role="region" aria-label="Branded Movie Presentation · scroll to view each slide">
+        <div class="project-deck-pdf-pages project-deck-pdf-pages--webtoon project-portfolio-img-stack">
+          <img src="assets/branded-movie-presentation-pages/slide-01.jpg?v=1" alt="Branded movie presentation slide 1 of 21" width="1440" height="810" decoding="async" />
+          <img src="assets/branded-movie-presentation-pages/slide-02.jpg?v=1" alt="Branded movie presentation slide 2 of 21" width="1440" height="810" decoding="async" loading="lazy" />
+          <img src="assets/branded-movie-presentation-pages/slide-03.jpg?v=1" alt="Branded movie presentation slide 3 of 21" width="1440" height="810" decoding="async" loading="lazy" />
+          <img src="assets/branded-movie-presentation-pages/slide-04.jpg?v=1" alt="Branded movie presentation slide 4 of 21" width="1440" height="810" decoding="async" loading="lazy" />
+          <img src="assets/branded-movie-presentation-pages/slide-05.jpg?v=1" alt="Branded movie presentation slide 5 of 21" width="1440" height="810" decoding="async" loading="lazy" />
+          <img src="assets/branded-movie-presentation-pages/slide-06.jpg?v=1" alt="Branded movie presentation slide 6 of 21" width="1440" height="810" decoding="async" loading="lazy" />
+          <img src="assets/branded-movie-presentation-pages/slide-07.jpg?v=1" alt="Branded movie presentation slide 7 of 21" width="1440" height="810" decoding="async" loading="lazy" />
+          <img src="assets/branded-movie-presentation-pages/slide-08.jpg?v=1" alt="Branded movie presentation slide 8 of 21" width="1440" height="810" decoding="async" loading="lazy" />
+          <img src="assets/branded-movie-presentation-pages/slide-09.jpg?v=1" alt="Branded movie presentation slide 9 of 21" width="1440" height="810" decoding="async" loading="lazy" />
+          <img src="assets/branded-movie-presentation-pages/slide-10.jpg?v=1" alt="Branded movie presentation slide 10 of 21" width="1440" height="810" decoding="async" loading="lazy" />
+          <img src="assets/branded-movie-presentation-pages/slide-11.jpg?v=1" alt="Branded movie presentation slide 11 of 21" width="1440" height="810" decoding="async" loading="lazy" />
+          <img src="assets/branded-movie-presentation-pages/slide-12.jpg?v=1" alt="Branded movie presentation slide 12 of 21" width="1440" height="810" decoding="async" loading="lazy" />
+          <img src="assets/branded-movie-presentation-pages/slide-13.jpg?v=1" alt="Branded movie presentation slide 13 of 21" width="1440" height="810" decoding="async" loading="lazy" />
+          <img src="assets/branded-movie-presentation-pages/slide-14.jpg?v=1" alt="Branded movie presentation slide 14 of 21" width="1440" height="810" decoding="async" loading="lazy" />
+          <img src="assets/branded-movie-presentation-pages/slide-15.jpg?v=1" alt="Branded movie presentation slide 15 of 21" width="1440" height="810" decoding="async" loading="lazy" />
+          <img src="assets/branded-movie-presentation-pages/slide-16.jpg?v=1" alt="Branded movie presentation slide 16 of 21" width="1440" height="810" decoding="async" loading="lazy" />
+          <img src="assets/branded-movie-presentation-pages/slide-17.jpg?v=1" alt="Branded movie presentation slide 17 of 21" width="1440" height="810" decoding="async" loading="lazy" />
+          <img src="assets/branded-movie-presentation-pages/slide-18.jpg?v=1" alt="Branded movie presentation slide 18 of 21" width="1440" height="810" decoding="async" loading="lazy" />
+          <img src="assets/branded-movie-presentation-pages/slide-19.jpg?v=1" alt="Branded movie presentation slide 19 of 21" width="1440" height="810" decoding="async" loading="lazy" />
+          <img src="assets/branded-movie-presentation-pages/slide-20.jpg?v=1" alt="Branded movie presentation slide 20 of 21" width="1440" height="810" decoding="async" loading="lazy" />
+          <img src="assets/branded-movie-presentation-pages/slide-21.jpg?v=1" alt="Branded movie presentation slide 21 of 21" width="1440" height="810" decoding="async" loading="lazy" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p class="site-footer-credit">
+      <a href="index.html" class="site-footer-logo-link" aria-label="Janice Yoon · home">
+        <img class="site-footer-logo" src="assets/home-wordmark-janice-yoon.png?v=3" alt="" width="480" height="329" decoding="async" />
+      </a>
+    </p>
+  </footer>
+<script src="js/project-artwork-nav.js?v=15" defer></script>
+  <script src="js/project-media-lightbox.js?v=2" defer></script>
+<div
+  class="home-bubble-float home-bubble-float--large"
+  id="jy-home-bubble"
+  role="img"
+  aria-label="Soap bubble · drag to move; double-tap or double-click to pop"
+  data-storage-key="jy-home-bubble-xy-v2"
+  data-default-x="0"
+  data-default-y="0"
+>
+  <div class="home-bubble-float-bob">
+    <img
+      class="home-bubble-float-img"
+      src="assets/home-bubble-float.png?v=2"
+      alt=""
+      width="200"
+      height="198"
+      decoding="async"
+      draggable="false"
+    />
+  </div>
+</div>
+<div
+  class="home-bubble-float home-bubble-float--pearlescent"
+  id="jy-home-bubble-b"
+  role="img"
+  aria-label="Iridescent soap bubble · drag to move; double-tap or double-click to pop"
+  data-storage-key="jy-home-bubble-xy-b-v2"
+  data-default-x="95"
+  data-default-y="-55"
+>
+  <div class="home-bubble-float-bob">
+    <img
+      class="home-bubble-float-img"
+      src="assets/home-bubble-float-b.png?v=2"
+      alt=""
+      width="200"
+      height="198"
+      decoding="async"
+      draggable="false"
+    />
+  </div>
+</div>
+<div
+  class="home-bubble-float home-bubble-float--mini"
+  id="jy-home-bubble-c"
+  role="img"
+  aria-label="Small iridescent bubble · drag to move; double-tap or double-click to pop"
+  data-storage-key="jy-home-bubble-xy-c-v2"
+  data-default-x="-72"
+  data-default-y="58"
+>
+  <div class="home-bubble-float-bob">
+    <img
+      class="home-bubble-float-img"
+      src="assets/home-bubble-float-b.png?v=2"
+      alt=""
+      width="200"
+      height="198"
+      decoding="async"
+      draggable="false"
+    />
+  </div>
+</div>
+<div
+  class="home-bubble-float home-bubble-float--photo"
+  id="jy-home-bubble-photo"
+  role="img"
+  aria-label="Small soap bubble photo · drag to move; double-tap or double-click to pop"
+  data-storage-key="jy-home-bubble-xy-photo-v2"
+  data-default-x="62"
+  data-default-y="44"
+>
+  <div class="home-bubble-float-bob">
+    <img
+      class="home-bubble-float-img"
+      src="assets/home-bubble-float-photo.png"
+      alt=""
+      width="200"
+      height="198"
+      decoding="async"
+      draggable="false"
+    />
+  </div>
+</div>
+<div
+  class="home-bubble-float home-bubble-float--soap"
+  id="jy-home-bubble-soap"
+  role="img"
+  aria-label="Realistic soap bubble · drag to move; double-tap or double-click to pop"
+  data-storage-key="jy-home-bubble-xy-soap-v1"
+  data-default-x="-38"
+  data-default-y="-28"
+>
+  <div class="home-bubble-float-bob">
+    <img
+      class="home-bubble-float-img"
+      src="assets/home-bubble-float-soap.png?v=1"
+      alt=""
+      width="736"
+      height="736"
+      decoding="async"
+      draggable="false"
+    />
+  </div>
+</div>
+</body>
+</html>

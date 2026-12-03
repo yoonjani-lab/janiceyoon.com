@@ -1,0 +1,51 @@
+/* Homepage fills the browser window: title and cover use the full main column. */
+body.portfolio-page.home-narrative,
+body.portfolio-page.home-narrative > .site-shell,
+body.portfolio-page.home-narrative .site-shell-main {
+	min-height: 100vh;
+}
+
+body.portfolio-page.home-narrative .site-sidebar {
+	max-height: 100vh;
+	overflow-y: auto;
+}
+
+body.portfolio-page.home-narrative .home-narrative-main {
+	max-width: none;
+	width: 100%;
+	flex: 1 1 auto;
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+
+body.portfolio-page.home-narrative .home-narrative-title-img {
+	width: min(100%, 860px);
+}
+
+body.portfolio-page.home-narrative .home-narrative-figure--cover-static {
+	flex: 1 1 auto;
+	display: flex;
+	min-height: 46vh;
+}
+
+body.portfolio-page.home-narrative .home-narrative-cover-frame {
+	flex: 1 1 auto;
+	width: 100%;
+	aspect-ratio: auto;
+	min-height: 48vh;
+	max-height: none;
+}
+
+@media (max-width: 900px) {
+	body.portfolio-page.home-narrative,
+	body.portfolio-page.home-narrative > .site-shell,
+	body.portfolio-page.home-narrative .site-shell-main {
+		min-height: 0;
+	}
+
+	body.portfolio-page.home-narrative .home-narrative-cover-frame {
+		aspect-ratio: 16 / 10;
+		min-height: 42vh;
+	}
+}
