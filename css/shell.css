@@ -304,8 +304,19 @@ body.portfolio-page a {
 .works-grid {
 	display: grid;
 	grid-template-columns: repeat(3, minmax(0, 1fr));
-	gap: clamp(18px, 2.4vw, 34px);
+	gap: clamp(14px, 1.6vw, 22px);
 	margin: 0;
+}
+
+body.works-page .site-shell-main {
+	background-color: #f6f4f0;
+	background-image: url("../img/ui/site-lace-bg.png");
+	background-repeat: repeat;
+	background-size: min(300px, 46vw) auto;
+}
+
+.works-main {
+	padding: clamp(16px, 2vw, 28px) clamp(14px, 1.8vw, 26px) 56px;
 }
 
 .tile {
