@@ -104,16 +104,19 @@ a {
 }
 
 .page-body {
-	padding: 0 16px 48px;
+	padding: 0 0 48px;
 }
 
 .hero {
 	display: grid;
-	grid-template-columns: minmax(260px, 460px) 520px;
-	justify-content: start;
-	gap: 28px 56px;
+	grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.95fr);
 	align-items: center;
-	margin: 48px 40px 80px;
+	width: 100%;
+	min-height: calc(100vh - 132px);
+	box-sizing: border-box;
+	gap: clamp(20px, 3vw, 64px);
+	margin: 0;
+	padding: clamp(24px, 4vh, 56px) clamp(32px, 5vw, 88px);
 }
 
 .hero-copy {
@@ -124,7 +127,7 @@ a {
 .hero-kicker {
 	margin: 0 0 18px;
 	font-family: var(--font-accent);
-	font-size: 12px;
+	font-size: clamp(13px, 1.15vw, 18px);
 	letter-spacing: 0.18em;
 	text-transform: uppercase;
 	color: #111C47;
@@ -132,18 +135,19 @@ a {
 
 .hero-stage {
 	position: relative;
-	height: 520px;
+	width: 100%;
+	height: clamp(420px, 72vh, 920px);
 }
 
 .hero-waves {
 	position: absolute;
 	z-index: 0;
-	right: -20px;
-	bottom: 20px;
-	width: 340px;
-	height: 280px;
+	right: 0;
+	bottom: 2%;
+	width: 90%;
+	height: 48%;
 	object-fit: contain;
-	object-position: center;
+	object-position: right bottom;
 	pointer-events: none;
 }
 
@@ -151,8 +155,8 @@ a {
 	position: relative;
 	z-index: 1;
 	display: block;
-	width: 280px;
-	margin: 36px 0 0 8px;
+	width: 68%;
+	margin: 6% 0 0 0;
 }
 
 .hero-image {
@@ -165,13 +169,13 @@ a {
 .hero-intro {
 	position: relative;
 	z-index: 2;
-	max-width: 12em;
+	max-width: 11em;
 	margin: 0 0 18px;
 	color: #111C47;
 	font-family: var(--font-display);
-	font-size: clamp(32px, 4.4vw, 52px);
+	font-size: clamp(46px, 5.2vw, 84px);
 	font-weight: 400;
-	line-height: 1.05;
+	line-height: 0.98;
 }
 
 .hero-intro span {
@@ -191,22 +195,22 @@ a {
 .hero-tagline {
 	position: relative;
 	z-index: 2;
-	max-width: 28em;
+	max-width: 16em;
 	margin: 0 0 22px;
 	color: #111C47;
 	font-family: var(--font-display);
-	font-size: clamp(18px, 2.1vw, 24px);
+	font-size: clamp(22px, 2.3vw, 40px);
 	font-weight: 400;
-	line-height: 1.4;
+	line-height: 1.35;
 }
 
 .hero-links {
 	display: flex;
 	flex-wrap: wrap;
-	gap: 10px 18px;
+	gap: 12px 22px;
 	margin: 0;
 	font-family: var(--font-accent);
-	font-size: 12px;
+	font-size: clamp(14px, 1.25vw, 20px);
 	letter-spacing: 0.14em;
 	text-transform: uppercase;
 }
@@ -232,9 +236,9 @@ a {
 .hero-flower-2 {
 	position: absolute;
 	z-index: 3;
-	top: 8px;
-	right: 24px;
-	width: 148px;
+	top: 0;
+	right: 0;
+	width: 36%;
 	height: auto;
 	transform: rotate(-12deg);
 	pointer-events: none;
@@ -243,9 +247,9 @@ a {
 .hero-flower-3 {
 	position: absolute;
 	z-index: 3;
-	left: 168px;
-	bottom: 28px;
-	width: 128px;
+	left: 28%;
+	bottom: 0;
+	width: 32%;
 	height: auto;
 	transform: rotate(16deg);
 	pointer-events: none;
@@ -254,11 +258,18 @@ a {
 @media (max-width: 800px) {
 	.hero {
 		grid-template-columns: 1fr;
-		margin: 28px 12px 48px;
+		min-height: 0;
+		margin: 0;
+		padding: 28px 16px 40px;
+	}
+
+	.hero-intro {
+		font-size: clamp(40px, 12vw, 64px);
 	}
 
 	.hero-stage {
-		min-height: 380px;
+		height: 92vw;
+		min-height: 340px;
 	}
 
 	.site-header,
