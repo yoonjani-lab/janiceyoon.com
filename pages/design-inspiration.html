@@ -4,28 +4,39 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Design Inspiration — Janice</title>
-  <link rel="stylesheet" type="text/css" href="../css/stylesheet.css?v=60">
+  <link rel="stylesheet" type="text/css" href="../css/stylesheet.css?v=63">
+  <link rel="stylesheet" href="../css/shell.css?v=2">
 </head>
-<body>
-  <header>
-    <div class="site-header">
-      <div class="header-side header-left">
-        <a href="https://janiceyoon.github.io/Website/index.html">Portfolio</a>
+<body class="portfolio-page">
+  <div class="site-shell">
+<aside class="site-sidebar" aria-label="Primary navigation">
+      <a href="../index.html" aria-label="Janice Yoon · home">
+        <img class="site-sidebar-logo" src="../img/ui/home-wordmark-janice-yoon.png" alt="Janice Yoon">
+      </a>
+      <div class="site-sidebar-cursor-row" role="group" aria-label="Custom mouse cursor">
+        <button type="button" data-cursor-set="bubble" aria-label="Bubble cursor"><img src="../img/ui/bubble-cursor.png" alt=""></button>
+        <button type="button" data-cursor-set="plumeria" aria-label="Plumeria cursor"><img src="../img/ui/sakura-cursor-sm.png" alt=""></button>
+        <button type="button" data-cursor-set="sakura" aria-label="Sakura cursor"><img src="../img/ui/plumeria-cursor.png" alt=""></button>
+        <button type="button" data-cursor-set="cherry" aria-label="Cherry cursor"><img src="../img/ui/cherry-cursor.png" alt=""></button>
       </div>
-      <h1><a href="../index.html"><img src="../img/janice-yoon.png" alt="Janice Yoon"></a></h1>
-      <div class="header-side header-right">
-        <a href="contact.html">Contact</a>
-      </div>
-    </div>
-    <div class="announce">
-      <a href="about.html">About</a>
-			<a href="../index.html#works">Works</a>
-      <a href="my-background.html">My Background</a>
-      <a href="design-inspiration.html">Design Inspiration</a>
-      <a href="everyday-object.html">Everyday Object</a>
-      <a href="exercise-3.html">Exercise 3</a>
-    </div>
-  </header>
+      <p class="site-sidebar-cursor-hint">click me!</p>
+      <hr class="site-sidebar-hr">
+      <p class="site-sidebar-byline">
+        <span>Multidisciplinary creative</span>
+        <span>Visual designer</span>
+      </p>
+      <nav class="site-sidebar-nav" aria-label="Site sections">
+        <a class="site-sidebar-link" href="../index.html">Homepage</a>
+        <a class="site-sidebar-link" href="about.html">About</a>
+        <a class="site-sidebar-link" href="../index.html#works">Works</a>
+        <a class="site-sidebar-link is-current" href="design-inspiration.html">Design Inspiration</a>
+        <a class="site-sidebar-link" href="everyday-object.html">Everyday Object</a>
+        <a class="site-sidebar-link" href="exercise-3.html">Exercise 3</a>
+        <a class="site-sidebar-link" href="my-background.html">My Background</a>
+        <a class="site-sidebar-link" href="contact.html">Contact</a>
+      </nav>
+    </aside>
+  <div class="site-shell-main">
 
   <div class="page-body">
     <main class="exercise-main">
@@ -46,5 +57,16 @@
       </div>
     </main>
   </div>
+</div></div>
+<script>
+document.querySelectorAll("[data-cursor-set]").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    var name = btn.getAttribute("data-cursor-set");
+    var root = document.documentElement;
+    if (root.getAttribute("data-cursor") === name) root.removeAttribute("data-cursor");
+    else root.setAttribute("data-cursor", name);
+  });
+});
+</script>
 </body>
 </html>
